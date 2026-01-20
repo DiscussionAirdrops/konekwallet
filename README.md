@@ -22,7 +22,7 @@ Simak panduan lengkap langkah demi langkah pembuatan project ini di YouTube:
 - **[ReactJS](https://react.dev/)** - Library JavaScript untuk membangun UI.
 - **[Vite](https://vitejs.dev/)** - Frontend Tooling generasi baru.
 - **[TypeScript](https://www.typescriptlang.org/)** - Superset JavaScript dengan tipe data statis.
-- **[v0.app](https://v0.app/)** - Generative AI untuk desain komponen UI.
+- **[v0.app](https://v0.app/ref/P2GMDJ)** - Generative AI untuk desain komponen UI.
 
 ## 🚀 Cara Menjalankan Project (Installation)
 
